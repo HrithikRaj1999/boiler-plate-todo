@@ -1,0 +1,12 @@
+# Reload Go server on file changes
+root = "."
+tmp_dir = "tmp"
+
+[build]
+cmd = "go build -o ./tmp/server.exe ./cmd/server"
+bin = "tmp/server.exe"
+include_ext = ["go","mod","sum"]
+exclude_dir = ["client","tmp","vendor",".git"]
+
+[log]
+time = true

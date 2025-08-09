@@ -1,4 +1,4 @@
-import { Filter } from "@types/todo";
+import { Filter } from "@types";
 
 type Props = {
   value: Filter;
